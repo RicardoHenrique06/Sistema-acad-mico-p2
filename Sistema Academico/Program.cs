@@ -29,8 +29,12 @@ void menuPrincipal()
             menuPrincipal();
             break;
         case 3:
+            cadastraProfessor();
+            menuPrincipal();
             break;
         case 4:
+            buscaProfessor();
+            menuPrincipal();
             break;
         default:
             Console.WriteLine("Opção invalida");
